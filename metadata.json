@@ -1,0 +1,5 @@
+{
+  "name": "History Script Generator",
+  "description": "An app to generate scripts in the style of 'Boring History For Sleep' YouTube videos.",
+  "requestFramePermissions": []
+}
